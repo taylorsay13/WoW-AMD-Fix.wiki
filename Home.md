@@ -22,6 +22,11 @@ Current WoW either runs under DX11 or DX12. By default those are your two option
 
 I had a small play with using VKD3D for this fix as under linux I had slightly higher performance with it and I did not have a shader precompilation phase but it just crashed on boot so I settled for DXVK. 
 
+## Can this get me banned?
+Linux users (myself included for a little while) have been playing with this solution for years. Blizzard even fixed an issue with battle.net specifically for linux users in 2023 so they are well aware people do it and while they don't officially support us in any way they have not shown any signs of hostility toward us.
+
+As every guide ever has said. Your milage may vary and I am not responsible if you get banned, break your game, break your PC, crash your car, burn your hand on your oven etc. etc. 
+
 ## Classic??
 I have not tried it. I don't see why it would not work though. Where you see "\_retail_" below just imagine it says "\_classic_era_"
 
